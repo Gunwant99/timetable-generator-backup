@@ -1,0 +1,92 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* 1. Force Landscape (Moved outside for better browser support) */
+@page {
+  size: landscape;
+  margin: 10mm;
+}
+
+/* --- THE NUCLEAR PDF EXPORT OVERRIDE --- */
+@media print {
+  /* 2. DESTROY ALL DASHBOARD SCREEN LOCKS & SHRINK TO FIT */
+  html, body, #root, main, div {
+    height: auto !important;
+    min-height: auto !important;
+    max-height: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    overflow: visible !important;
+    position: static !important;
+    zoom: 0.8; /* Shrinks the whole page to 80% so it fits! */
+  }
+
+  /* 3. Hide the Sidebar, Navigation, and Buttons */
+  aside, nav, header, button {
+    display: none !important;
+  }
+
+  /* 4. Force the main dashboard area to take up the whole paper */
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* 5. Force the table to stretch correctly */
+  table {
+    width: 100% !important;
+    table-layout: fixed !important; 
+  }
+
+  /* 6. Force Chrome/Edge to print your background colors */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Optional: Remove the card shadow so it looks like a clean document */
+  .glass-card {
+    box-shadow: none !important;
+    border: none !important;
+    background: transparent !important;
+  }
+}
